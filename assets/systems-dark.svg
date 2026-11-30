@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196" role="img" aria-labelledby="sys-dark-title sys-dark-desc">
+  <title id="sys-dark-title">Selected Systems Architectural Blueprint (Dark)</title>
+  <desc id="sys-dark-desc">Dark-theme three-column technical blueprint summarizing ResiCache single-flight cache protection, UltiCode outbox and Docker sandbox delivery, and BossAnalyze analytics with versioned résumé history.</desc>
+
+  <!-- Unified Swiss blueprint frame -->
+  <rect x="0.5" y="0.5" width="959" height="195" rx="4" fill="#161914" stroke="#353b30"/>
+  <rect x="1" y="1" width="958" height="28" rx="3" fill="#1d211a"/>
+  <line x1="1" y1="29.5" x2="959" y2="29.5" stroke="#353b30"/>
+  <line x1="1" y1="163.5" x2="959" y2="163.5" stroke="#282d24"/>
+
+  <!-- Column separators -->
+  <line x1="320.5" y1="30" x2="320.5" y2="195" stroke="#353b30"/>
+  <line x1="640.5" y1="30" x2="640.5" y2="195" stroke="#353b30"/>
+
+  <!-- Header bar -->
+  <text x="20" y="19" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#e8e5e1">SYSTEM TOPOLOGY INDEX // 03 REPOSITORIES</text>
+  <text x="940" y="19" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9.5" letter-spacing="1.1" fill="#888277">SOURCE-VERIFIED</text>
+
+  <!-- ==================== COLUMN 01: RESICACHE ==================== -->
+  <text x="20" y="52" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#ddb788">01 · CACHE PROTECTION</text>
+  <text x="20" y="74" font-family="'SF Pro Display', 'Segoe UI', 'Helvetica Neue', system-ui, sans-serif" font-size="19" font-weight="700" fill="#f3f1eb">ResiCache</text>
+
+  <!-- Schematic 01: Single-flight coalescing gate -->
+  <g transform="translate(20, 88)">
+    <rect x="0.5" y="0.5" width="280" height="58" rx="2" fill="#1c2019" stroke="#353b30"/>
+    <!-- 3 concurrent misses -->
+    <path d="M14 14 H56 L76 29 M14 29 H76 M14 44 H56 L76 29" fill="none" stroke="#8b8f75" stroke-width="1.4"/>
+    <circle cx="14" cy="14" r="2.2" fill="#8b8f75"/>
+    <circle cx="14" cy="29" r="2.2" fill="#8b8f75"/>
+    <circle cx="14" cy="44" r="2.2" fill="#8b8f75"/>
+    <!-- Single-flight gate -->
+    <rect x="78" y="16" width="66" height="26" rx="2" fill="#2d3427" stroke="#555c45"/>
+    <text x="111" y="32.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9" font-weight="600" fill="#eeede8">SYNC GATE</text>
+    <!-- Single origin load -->
+    <line x1="144" y1="29" x2="178" y2="29" stroke="#ddb788" stroke-width="1.8"/>
+    <path d="M174 25 L180 29 L174 33" fill="none" stroke="#ddb788" stroke-width="1.6"/>
+    <!-- Redis / Origin block -->
+    <rect x="184" y="16" width="80" height="26" rx="2" fill="#141712" stroke="#ddb788" stroke-width="1.2"/>
+    <text x="224" y="32.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9" font-weight="600" fill="#ddb788">1× ORIGIN</text>
+  </g>
+
+  <text x="20" y="182" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="10" fill="#9a9487">Java 21 · Spring Boot 4 · Redis</text>
+
+  <!-- ==================== COLUMN 02: ULTICODE ==================== -->
+  <text x="340" y="52" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#ddb788">02 · ONLINE JUDGE · v1.0.4</text>
+  <text x="340" y="74" font-family="'SF Pro Display', 'Segoe UI', 'Helvetica Neue', system-ui, sans-serif" font-size="19" font-weight="700" fill="#f3f1eb">UltiCode</text>
+
+  <!-- Schematic 02: Outbox -> Streams -> Docker Sandbox -->
+  <g transform="translate(340, 88)">
+    <rect x="0.5" y="0.5" width="280" height="58" rx="2" fill="#1c2019" stroke="#353b30"/>
+    <!-- Outbox node -->
+    <rect x="12" y="16" width="66" height="26" rx="2" fill="#141712" stroke="#626856"/>
+    <text x="45" y="32.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9" font-weight="600" fill="#e8e5e1">OUTBOX</text>
+    <!-- Arrow 1 -->
+    <line x1="78" y1="29" x2="100" y2="29" stroke="#ddb788" stroke-width="1.6"/>
+    <path d="M96 25.5 L101.5 29 L96 32.5" fill="none" stroke="#ddb788" stroke-width="1.5"/>
+    <!-- Streams node -->
+    <rect x="104" y="16" width="72" height="26" rx="2" fill="#2d3427" stroke="#555c45"/>
+    <text x="140" y="32.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9" font-weight="600" fill="#eeede8">STREAMS</text>
+    <!-- Retry loop back to Outbox -->
+    <path d="M140 42 v8.5 h-88 v-7" fill="none" stroke="#ddb788" stroke-width="1.1" stroke-dasharray="2.5 2"/>
+    <path d="M49.2 46.5 L52 43 L54.8 46.5" fill="none" stroke="#ddb788" stroke-width="1.2"/>
+    <!-- Arrow 2 -->
+    <line x1="176" y1="29" x2="198" y2="29" stroke="#8b8f75" stroke-width="1.6"/>
+    <path d="M194 25.5 L199.5 29 L194 32.5" fill="none" stroke="#8b8f75" stroke-width="1.5"/>
+    <!-- Sandbox node -->
+    <rect x="202" y="16" width="66" height="26" rx="2" fill="#141712" stroke="#ddb788" stroke-width="1.2"/>
+    <text x="235" y="32.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9" font-weight="600" fill="#ddb788">SANDBOX</text>
+  </g>
+
+  <text x="340" y="182" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="10" fill="#9a9487">Java 17 · Redis Streams · Docker · Vue 3</text>
+
+  <!-- ==================== COLUMN 03: BOSSANALYZE ==================== -->
+  <text x="660" y="52" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#ddb788">03 · RECRUITMENT ANALYTICS</text>
+  <text x="660" y="74" font-family="'SF Pro Display', 'Segoe UI', 'Helvetica Neue', system-ui, sans-serif" font-size="19" font-weight="700" fill="#f3f1eb">BossAnalyze</text>
+
+  <!-- Schematic 03: Salary/Job Distribution + Versioned Résumé -->
+  <g transform="translate(660, 88)">
+    <rect x="0.5" y="0.5" width="280" height="58" rx="2" fill="#1c2019" stroke="#353b30"/>
+    <!-- Distribution bars -->
+    <line x1="16" y1="44.5" x2="114" y2="44.5" stroke="#555849"/>
+    <rect x="22" y="28" width="12" height="16" fill="#555c45"/>
+    <rect x="40" y="19" width="12" height="25" fill="#7a8163"/>
+    <rect x="58" y="12" width="12" height="32" fill="#ddb788"/>
+    <rect x="76" y="23" width="12" height="21" fill="#7a8163"/>
+    <rect x="94" y="33" width="12" height="11" fill="#555c45"/>
+    <!-- Bridge -->
+    <line x1="126" y1="29" x2="152" y2="29" stroke="#4a5042" stroke-width="1.4" stroke-dasharray="2.5 2"/>
+    <!-- Versioned résumé stack -->
+    <rect x="162" y="11" width="98" height="30" rx="2" fill="#23281f" stroke="#414639"/>
+    <rect x="156" y="16" width="98" height="30" rx="2" fill="#141712" stroke="#8b8f75" stroke-width="1.2"/>
+    <text x="205" y="29" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="8.5" font-weight="600" fill="#f3f1eb">RÉSUMÉ REV</text>
+    <text x="205" y="40.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="8" fill="#ddb788">EDIT · HISTORY</text>
+  </g>
+
+  <text x="660" y="182" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="10" fill="#9a9487">Spring Cloud · Spark · Vue 3 · TS</text>
+</svg>

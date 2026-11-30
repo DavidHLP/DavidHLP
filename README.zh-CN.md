@@ -1,52 +1,61 @@
-![工程档案 — 个人工程项目与笔记索引](assets/archive-header.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img alt="DavidHLP — 工程档案" src="assets/hero-light.svg" width="100%">
+</picture>
 
-# DavidHLP
+[**RHINE LAB 知识库**](https://davidhlp.github.io/) &nbsp;·&nbsp; [精选项目](#01--精选项目) &nbsp;·&nbsp; [技术笔记](#02--技术笔记) &nbsp;·&nbsp; [**English**](README.md)
 
-**Java Backend Developer · Java 后端开发者**
-
-我开发 Java 后端服务与可复用组件，关注缓存行为、异步执行和服务边界，也参与前后端联调与 AI 辅助的全栈开发。
-
-[博客](https://davidhlp.github.io/) · [项目](#01--精选项目) · [笔记](#03--技术笔记) · [English](README.md)
+> 我是一名 Java 后端开发者，目前在开发 **ResiCache** 和 **UltiCode**。我在博客里记录缓存如何应对并发、系统如何从故障中恢复，以及怎样核验大批量数据变更。
 
 ## 01 / 精选项目
 
-### [ResiCache](https://github.com/DavidHLP/ResiCache)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/systems-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/systems-light.svg">
+  <img alt="精选项目拓扑索引：ResiCache、UltiCode、BossAnalyze" src="assets/systems-light.svg" width="100%">
+</picture>
 
-面向 Spring Cache 的扩展组件，将 Redis 缓存防护组织为可组合的策略。
+### [ResiCache](https://github.com/DavidHLP/ResiCache) &nbsp;·&nbsp; `Spring Cache` `Redis` `Java 21` `Spring Boot 4`
 
-- **策略组合。** 通过有序、可配置的处理器责任链，将防护规则与缓存操作分离。
-- **并发回源。** 启用 `sync=true` 时，同一 JVM 内相同键的请求共享加载结果；跨实例协调需要分布式锁后端。
+为 Spring Cache 提供 Redis 缓存防护。启用 `sync=true` 时，同一 JVM 内对同一个键的并发未命中可以共享一次回源的结果（需配置分布式锁后端或显式启用单机模式）。当前源码面向 Java 21 和 Spring Boot 4；选择已发布版本前请先核对兼容性。
 
-**核心技术：** Java · Spring Cache · Redis · Redisson
+↳ [并发回源实现](https://github.com/DavidHLP/ResiCache/blob/main/src/main/java/io/github/davidhlp/spring/cache/redis/cache/SyncSupport.java) &nbsp;·&nbsp; [兼容性与边界](https://github.com/DavidHLP/ResiCache/blob/main/COMPATIBILITY.md)
 
-项目处于早期阶段，API 可能调整。主分支面向 Spring Boot 4 / Java 21；使用已发布版本前需核对兼容性。
+### [UltiCode](https://github.com/DavidHLP/UltiCode) &nbsp;·&nbsp; `v1.0.4` `Java 17` `Redis Streams` `Docker` `Vue 3`
 
-[加载实现](https://github.com/DavidHLP/ResiCache/blob/main/src/main/java/io/github/davidhlp/spring/cache/redis/cache/SyncSupport.java) · [兼容性与限制](https://github.com/DavidHLP/ResiCache/blob/main/COMPATIBILITY.md)
+可自托管的在线评测平台，支持刷题和竞赛，由独立判题工作进程在隔离的 Docker 沙箱中执行代码。最新公开发行版为 [v1.0.4](https://github.com/DavidHLP/UltiCode/releases/tag/v1.0.4)。在当前源码中，启用提交服务的 outbox 和 Redis Streams 适配器后，判题任务通过 Redis Streams 投递，失败时重试。
 
----
+↳ [v1.0.4 发行说明](https://github.com/DavidHLP/UltiCode/releases/tag/v1.0.4) &nbsp;·&nbsp; [Outbox 投递实现](https://github.com/DavidHLP/UltiCode/blob/main/services/submission/src/main/java/com/ulticode/modules/queue/outbox/dispatcher/JudgeOutboxDispatcher.java) &nbsp;·&nbsp; [架构与边界](https://github.com/DavidHLP/UltiCode/blob/main/docs/ARCHITECTURE.md)
 
-### [UltiCode](https://github.com/DavidHLP/UltiCode)
+### [BossAnalyze](https://github.com/DavidHLP/BossAnalyze) &nbsp;·&nbsp; `Spring Cloud` `Spark` `Vue 3` `TypeScript`
 
-在线评测平台，支持提交代码并依据测试用例进行判题。
+招聘数据分析平台，提供岗位、地区和薪资分布视图。[简历工作区](https://github.com/DavidHLP/BossAnalyze/blob/main/frontend/README.md)支持编辑和查看版本历史。
 
-- **任务交付。** Outbox 路径将任务投递至 Redis Streams，投递失败时重试，对格式不完整的任务作死信处理。
-- **执行边界。** 独立判题工作进程在 Docker 中运行提交代码，配置网络隔离以及 CPU、内存和进程数限制。
+↳ [代码仓库](https://github.com/DavidHLP/BossAnalyze) &nbsp;·&nbsp; [简历工作区说明](https://github.com/DavidHLP/BossAnalyze/blob/main/frontend/README.md)
 
-**核心技术：** Java · Spring Boot · Redis · Docker · Vue 3 · TypeScript
+<br>
 
-Core profile 是需要显式启用的架构实验，并非默认拓扑。项目没有生产环境。
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/rule-light.svg">
+  <img alt="" src="assets/rule-light.svg" width="100%">
+</picture>
 
-[投递实现](https://github.com/DavidHLP/UltiCode/blob/main/services/submission/src/main/java/com/ulticode/modules/queue/outbox/dispatcher/JudgeOutboxDispatcher.java) · [项目状态与边界（中文）](https://github.com/DavidHLP/UltiCode/blob/main/docs/project/current-status.md)
+## 02 / 技术笔记
 
-## 02 / 工程方法
+精选自个人双语知识库的可追溯工程笔记。
 
-从明确的契约和失败场景出发，使用有针对性的测试、日志和可复现步骤检查改动。独立编写和调试代码，使用 AI 辅助探索与实现，并亲自审查其输出。
+| 日期 | 笔记 | 关注点 |
+| :--- | :--- | :--- |
+| <code>2026&#8209;11&#8209;27</code> | [可恢复批量抽取与大表变更](https://davidhlp.github.io/blog/legacy/note/zh-cn/recoverable-batch-extraction/) | 分片、控制批次大小、对账与切换。 |
+| <code>2026&#8209;09&#8209;08</code> | [ResiCache 如何合并并发回源请求](https://davidhlp.github.io/blog/legacy/note/zh-cn/resicache-single-flight/) | Future、分布式锁和二次查缓存如何配合。 |
+| <code>2026&#8209;09&#8209;08</code> | [UltiCode 的可恢复判题投递](https://davidhlp.github.io/blog/legacy/note/zh-cn/ulticode-outbox-redis-streams/) | 投递重试与 Stream 待确认消息的恢复。 |
 
-## 03 / 技术笔记
+[前往 **RHINE LAB** 阅读更多技术笔记 →](https://davidhlp.github.io/)
 
-精选实现笔记。**两篇文章均为中文，保留原始标题。**
-
-- [缓存击穿时，为什么要同时有 Future、分布式锁和 double-check？](https://davidhlp.github.io/note/resicache-single-flight/) — 请求合并、锁的作用范围与异常传播。
-- [UltiCode Outbox 与 Redis Streams：把判题投递做成可恢复状态](https://davidhlp.github.io/note/ulticode-outbox-redis-streams/) — 持久化投递意图、重试与恢复边界。
-
-[更多文章，请访问博客 →](https://davidhlp.github.io/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/rule-light.svg">
+  <img alt="" src="assets/rule-light.svg" width="100%">
+</picture>
