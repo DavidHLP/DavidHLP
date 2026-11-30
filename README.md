@@ -1,52 +1,61 @@
-![Engineering Archive — a personal engineering index](assets/archive-header.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img alt="DavidHLP — Engineering Archive" src="assets/hero-light.svg" width="100%">
+</picture>
 
-# DavidHLP
+[**RHINE LAB Archive**](https://davidhlp.github.io/) &nbsp;·&nbsp; [Projects](#01--selected-projects) &nbsp;·&nbsp; [Notes](#02--engineering-notes) &nbsp;·&nbsp; [**简体中文**](README.zh-CN.md)
 
-**Java Backend Developer**
-
-I build Java backend services and reusable components, focusing on cache behavior, asynchronous execution, and service boundaries. My work also spans frontend integration and AI-assisted full-stack development.
-
-[Blog](https://davidhlp.github.io/) · [Projects](#01--selected-projects) · [Notes](#03--field-notes) · [简体中文](README.zh-CN.md)
+> I’m a Java backend developer building **ResiCache** and **UltiCode**. I write about how caches behave under load, how systems recover from failures, and how to verify large data changes.
 
 ## 01 / Selected Projects
 
-### [ResiCache](https://github.com/DavidHLP/ResiCache)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/systems-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/systems-light.svg">
+  <img alt="System Topology Index: ResiCache, UltiCode, BossAnalyze" src="assets/systems-light.svg" width="100%">
+</picture>
 
-A Spring Cache extension for composing Redis cache protection.
+### [ResiCache](https://github.com/DavidHLP/ResiCache) &nbsp;·&nbsp; `Spring Cache` `Redis` `Java 21` `Spring Boot 4`
 
-- **Composable policies.** An ordered, configurable handler chain separates protection rules from cache operations.
-- **Concurrent loading.** With `sync=true`, same-key callers within one JVM share a loading result; cross-instance coordination requires a distributed-lock backend.
+Redis cache protection for Spring Cache. With `sync=true`, concurrent misses for the same key can share one load result within a JVM (with a distributed lock backend or an explicit local-only setting). The current source targets Java 21 and Spring Boot 4; check compatibility before choosing a published release.
 
-**Stack:** Java · Spring Cache · Redis · Redisson
+↳ [Single-flight implementation](https://github.com/DavidHLP/ResiCache/blob/main/src/main/java/io/github/davidhlp/spring/cache/redis/cache/SyncSupport.java) &nbsp;·&nbsp; [Compatibility & boundaries](https://github.com/DavidHLP/ResiCache/blob/main/COMPATIBILITY.md)
 
-Early-stage; APIs may change. The main branch targets Spring Boot 4 / Java 21; check compatibility before choosing a published release.
+### [UltiCode](https://github.com/DavidHLP/UltiCode) &nbsp;·&nbsp; `v1.0.4` `Java 17` `Redis Streams` `Docker` `Vue 3`
 
-[Loading implementation](https://github.com/DavidHLP/ResiCache/blob/main/src/main/java/io/github/davidhlp/spring/cache/redis/cache/SyncSupport.java) · [Compatibility & limitations](https://github.com/DavidHLP/ResiCache/blob/main/COMPATIBILITY.md)
+A self-hosted online judge for coding practice and contests, executing submissions in isolated Docker sandboxes. The latest public release is [v1.0.4](https://github.com/DavidHLP/UltiCode/releases/tag/v1.0.4). In the current source, with the submission outbox and its Streams adapter enabled, the dispatcher queues judge jobs in Redis Streams and retries failed dispatches.
 
----
+↳ [v1.0.4 Release](https://github.com/DavidHLP/UltiCode/releases/tag/v1.0.4) &nbsp;·&nbsp; [Outbox dispatcher](https://github.com/DavidHLP/UltiCode/blob/main/services/submission/src/main/java/com/ulticode/modules/queue/outbox/dispatcher/JudgeOutboxDispatcher.java) &nbsp;·&nbsp; [Architecture](https://github.com/DavidHLP/UltiCode/blob/main/docs/ARCHITECTURE.md)
 
-### [UltiCode](https://github.com/DavidHLP/UltiCode)
+### [BossAnalyze](https://github.com/DavidHLP/BossAnalyze) &nbsp;·&nbsp; `Spring Cloud` `Spark` `Vue 3` `TypeScript`
 
-An online judge platform for submitting code and evaluating it against test cases.
+Recruitment analytics with views for job roles, locations, and salary distributions. The [résumé workspace](https://github.com/DavidHLP/BossAnalyze/blob/main/frontend/README.md) supports editing and version history.
 
-- **Task delivery.** The outbox path feeds Redis Streams, with retries for dispatch failures and dead-letter handling for malformed jobs.
-- **Execution boundary.** Independent judge workers run submitted code in Docker with network isolation and CPU, memory, and process limits.
+↳ [Repository](https://github.com/DavidHLP/BossAnalyze) &nbsp;·&nbsp; [Résumé workspace](https://github.com/DavidHLP/BossAnalyze/blob/main/frontend/README.md)
 
-**Stack:** Java · Spring Boot · Redis · Docker · Vue 3 · TypeScript
+<br>
 
-The Core profile is an opt-in architecture experiment, not the default topology. The project has no production environment.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/rule-light.svg">
+  <img alt="" src="assets/rule-light.svg" width="100%">
+</picture>
 
-[Delivery implementation](https://github.com/DavidHLP/UltiCode/blob/main/services/submission/src/main/java/com/ulticode/modules/queue/outbox/dispatcher/JudgeOutboxDispatcher.java) · [Project status & boundaries (Chinese)](https://github.com/DavidHLP/UltiCode/blob/main/docs/project/current-status.md)
+## 02 / Engineering Notes
 
-## 02 / Engineering Approach
+Selected traceable engineering notes from the bilingual knowledge base.
 
-I start from explicit contracts and failure cases, and check changes with focused tests, logs, and reproducible steps. I write and debug code independently, using AI to assist exploration and implementation while reviewing its output myself.
+| Date | Note | Focus |
+| :--- | :--- | :--- |
+| <code>2026&#8209;11&#8209;27</code> | [Recoverable bulk extraction and large-table changes](https://davidhlp.github.io/blog/legacy/note/en/recoverable-batch-extraction/) | Partitioning, bounded batches, reconciliation, and database cutover. |
+| <code>2026&#8209;09&#8209;08</code> | [Single-flight loading in ResiCache](https://davidhlp.github.io/blog/legacy/note/en/resicache-single-flight/) | How futures, a distributed lock, and a second cache check work together. |
+| <code>2026&#8209;09&#8209;08</code> | [Recoverable judge delivery in UltiCode](https://davidhlp.github.io/blog/legacy/note/en/ulticode-outbox-redis-streams/) | Retries and recovery of pending stream entries. |
 
-## 03 / Field Notes
+[More engineering notes on **RHINE LAB** →](https://davidhlp.github.io/)
 
-Selected implementation notes. **Both articles are in Chinese; original titles are retained.**
-
-- [缓存击穿时，为什么要同时有 Future、分布式锁和 double-check？](https://davidhlp.github.io/note/resicache-single-flight/) — Request coalescing, lock scope, and failure propagation.
-- [UltiCode Outbox 与 Redis Streams：把判题投递做成可恢复状态](https://davidhlp.github.io/note/ulticode-outbox-redis-streams/) — Durable delivery intent, retries, and recovery boundaries.
-
-[More writing on the blog →](https://davidhlp.github.io/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/rule-light.svg">
+  <img alt="" src="assets/rule-light.svg" width="100%">
+</picture>
