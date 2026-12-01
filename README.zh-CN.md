@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="DavidHLP — 工程档案" src="assets/hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/hero-light.svg">
+  <img alt="DavidHLP — 工程档案" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/hero-light.svg" width="100%">
 </picture>
 
 [**RHINE LAB 知识库**](https://davidhlp.github.io/) &nbsp;·&nbsp; [精选项目](#01--精选项目) &nbsp;·&nbsp; [技术笔记](#02--技术笔记) &nbsp;·&nbsp; [**English**](README.md)
@@ -11,9 +11,9 @@
 ## 01 / 精选项目
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/systems-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/systems-light.svg">
-  <img alt="精选项目拓扑索引：ResiCache、UltiCode、BossAnalyze" src="assets/systems-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/systems-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/systems-light.svg">
+  <img alt="精选项目拓扑索引：ResiCache、UltiCode、BossAnalyze" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/systems-light.svg" width="100%">
 </picture>
 
 ### [ResiCache](https://github.com/DavidHLP/ResiCache) &nbsp;·&nbsp; `Spring Cache` `Redis` `Java 21` `Spring Boot 4`
@@ -37,9 +37,9 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/rule-light.svg">
-  <img alt="" src="assets/rule-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-light.svg">
+  <img alt="" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-light.svg" width="100%">
 </picture>
 
 ## 02 / 技术笔记
@@ -55,7 +55,7 @@
 [前往 **RHINE LAB** 阅读更多技术笔记 →](https://davidhlp.github.io/)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/rule-light.svg">
-  <img alt="" src="assets/rule-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-light.svg">
+  <img alt="" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-light.svg" width="100%">
 </picture>
