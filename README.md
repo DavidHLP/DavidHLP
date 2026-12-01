@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="DavidHLP — Engineering Archive" src="assets/hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/hero-light.svg">
+  <img alt="DavidHLP — Engineering Archive" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/hero-light.svg" width="100%">
 </picture>
 
 [**RHINE LAB Archive**](https://davidhlp.github.io/) &nbsp;·&nbsp; [Projects](#01--selected-projects) &nbsp;·&nbsp; [Notes](#02--engineering-notes) &nbsp;·&nbsp; [**简体中文**](README.zh-CN.md)
@@ -11,9 +11,9 @@
 ## 01 / Selected Projects
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/systems-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/systems-light.svg">
-  <img alt="System Topology Index: ResiCache, UltiCode, BossAnalyze" src="assets/systems-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/systems-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/systems-light.svg">
+  <img alt="System Topology Index: ResiCache, UltiCode, BossAnalyze" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/systems-light.svg" width="100%">
 </picture>
 
 ### [ResiCache](https://github.com/DavidHLP/ResiCache) &nbsp;·&nbsp; `Spring Cache` `Redis` `Java 21` `Spring Boot 4`
@@ -37,9 +37,9 @@ Recruitment analytics with views for job roles, locations, and salary distributi
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/rule-light.svg">
-  <img alt="" src="assets/rule-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-light.svg">
+  <img alt="" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-light.svg" width="100%">
 </picture>
 
 ## 02 / Engineering Notes
@@ -55,7 +55,7 @@ Selected traceable engineering notes from the bilingual knowledge base.
 [More engineering notes on **RHINE LAB** →](https://davidhlp.github.io/)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/rule-light.svg">
-  <img alt="" src="assets/rule-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-light.svg">
+  <img alt="" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-light.svg" width="100%">
 </picture>
