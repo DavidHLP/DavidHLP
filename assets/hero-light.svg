@@ -17,6 +17,6 @@
     <text x="0" y="160" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="50" font-weight="400" letter-spacing="-0.8" fill="#201914">Her Sunflower Smile</text>
     <text x="0" y="206" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="17" fill="#4C4037">Coding-agent guardrails, open-source fixes, and quiet essays in light &amp; code.</text>
     <line x1="0" y1="234" x2="620" y2="234" stroke="#DED2C3" stroke-opacity="0.7" stroke-width="1"/>
-    <text x="0" y="264" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" letter-spacing="0.4" fill="#7A6D63">Themis  ·  codebase-memory-mcp (9 merged)  ·  novel-sound (22 merged)</text>
+    <text x="0" y="264" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" letter-spacing="0.4" fill="#7A6D63">Themis  ·  codebase-memory-mcp  ·  novel-sound</text>
   </g>
 </svg>
