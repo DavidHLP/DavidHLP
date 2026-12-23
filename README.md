@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="DavidHLP — Her Sunflower Smile" src="./assets/hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@d5fe501a2f12f5d74847dd24b754c4e7adbb93c9/assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@d5fe501a2f12f5d74847dd24b754c4e7adbb93c9/assets/hero-light.svg">
+  <img alt="DavidHLP — Her Sunflower Smile" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@d5fe501a2f12f5d74847dd24b754c4e7adbb93c9/assets/hero-light.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -28,9 +28,9 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/rule-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/rule-light.svg">
-  <img alt="" src="./assets/rule-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@d5fe501a2f12f5d74847dd24b754c4e7adbb93c9/assets/rule-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@d5fe501a2f12f5d74847dd24b754c4e7adbb93c9/assets/rule-light.svg">
+  <img alt="" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@d5fe501a2f12f5d74847dd24b754c4e7adbb93c9/assets/rule-light.svg" width="100%">
 </picture>
 
 ## 02 / Open source
@@ -61,9 +61,9 @@ Built and hardened the experimental Linux desktop port (`Flutter` / `Rust`):
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/rule-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/rule-light.svg">
-  <img alt="" src="./assets/rule-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@d5fe501a2f12f5d74847dd24b754c4e7adbb93c9/assets/rule-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@d5fe501a2f12f5d74847dd24b754c4e7adbb93c9/assets/rule-light.svg">
+  <img alt="" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@d5fe501a2f12f5d74847dd24b754c4e7adbb93c9/assets/rule-light.svg" width="100%">
 </picture>
 
 ## 03 / Writing
