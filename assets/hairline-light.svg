@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="14" viewBox="0 0 880 14" aria-hidden="true">
+  <defs>
+    <linearGradient id="hllight" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="424" y2="0">
+      <stop offset="0%" stop-color="#ded2c3" stop-opacity="0"/>
+      <stop offset="12%" stop-color="#ded2c3" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ded2c3" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="hrlight" gradientUnits="userSpaceOnUse" x1="456" y1="0" x2="880" y2="0">
+      <stop offset="0%" stop-color="#ded2c3" stop-opacity="0.95"/>
+      <stop offset="88%" stop-color="#ded2c3" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ded2c3" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="0" y1="7" x2="424" y2="7" stroke="url(#hllight)" stroke-width="1"/>
+  <line x1="456" y1="7" x2="880" y2="7" stroke="url(#hrlight)" stroke-width="1"/>
+  <circle cx="440" cy="7" r="1.9" fill="#9b5b32" fill-opacity="0.80"/>
+</svg>
