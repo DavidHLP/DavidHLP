@@ -1,8 +1,5 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3c489ff3696587daf1ecd06c487f0db2fce14f2c/assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3c489ff3696587daf1ecd06c487f0db2fce14f2c/assets/hero-light.svg">
-  <img alt="DavidHLP — Her Sunflower Smile" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3c489ff3696587daf1ecd06c487f0db2fce14f2c/assets/hero-light.svg" width="100%">
-</picture>
+<img alt="Her Sunflower Smile — 插画 EB十" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@897f15c7c2f26235db2727c046da6c58a84a09a7/assets/cover.jpg" width="100%">
+<p align="right"><sub>插画 <a href="https://www.pixiv.net/users/2345928">EB十</a></sub></p>
 
 <p align="center">
   <a href="https://davidhlp.github.io/her-sunflower-smile/">博客</a> &nbsp;·&nbsp;
