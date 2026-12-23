@@ -1,61 +1,78 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/hero-light.svg">
-  <img alt="DavidHLP — 工程档案" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="DavidHLP — Her Sunflower Smile" src="./assets/hero-light.svg" width="100%">
 </picture>
 
-[**RHINE LAB 知识库**](https://davidhlp.github.io/) &nbsp;·&nbsp; [精选项目](#01--精选项目) &nbsp;·&nbsp; [技术笔记](#02--技术笔记) &nbsp;·&nbsp; [**English**](README.md)
+<p align="center">
+  <a href="https://davidhlp.github.io/her-sunflower-smile/"><strong>Her Sunflower Smile</strong></a> &nbsp;·&nbsp;
+  <a href="https://davidhlp.github.io/Sites-Themis/">Themis</a> &nbsp;·&nbsp;
+  <a href="#02--开源贡献">开源贡献</a> &nbsp;·&nbsp;
+  <a href="#03--文章">文章</a> &nbsp;·&nbsp;
+  <a href="README.md"><strong>English</strong></a>
+</p>
 
-> 我是一名 Java 后端开发者，目前在开发 **ResiCache** 和 **UltiCode**。我在博客里记录缓存如何应对并发、系统如何从故障中恢复，以及怎样核验大批量数据变更。
+> 在后 AI 时代，写样板代码早不是瓶颈——边界、验证与审美才是。  
+> 我给编程助手写规则，向开源项目提补丁，也在博客里写点关于光影和代码的随笔。
 
-## 01 / 精选项目
+<br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/systems-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/systems-light.svg">
-  <img alt="精选项目拓扑索引：ResiCache、UltiCode、BossAnalyze" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/systems-light.svg" width="100%">
-</picture>
+## 01 / 在做的项目
 
-### [ResiCache](https://github.com/DavidHLP/ResiCache) &nbsp;·&nbsp; `Spring Cache` `Redis` `Java 21` `Spring Boot 4`
-
-为 Spring Cache 提供 Redis 缓存防护。启用 `sync=true` 时，同一 JVM 内对同一个键的并发未命中可以共享一次回源的结果（需配置分布式锁后端或显式启用单机模式）。当前源码面向 Java 21 和 Spring Boot 4；选择已发布版本前请先核对兼容性。
-
-↳ [并发回源实现](https://github.com/DavidHLP/ResiCache/blob/main/src/main/java/io/github/davidhlp/spring/cache/redis/cache/SyncSupport.java) &nbsp;·&nbsp; [兼容性与边界](https://github.com/DavidHLP/ResiCache/blob/main/COMPATIBILITY.md)
-
-### [UltiCode](https://github.com/DavidHLP/UltiCode) &nbsp;·&nbsp; `v1.0.4` `Java 17` `Redis Streams` `Docker` `Vue 3`
-
-可自托管的在线评测平台，支持刷题和竞赛，由独立判题工作进程在隔离的 Docker 沙箱中执行代码。最新公开发行版为 [v1.0.4](https://github.com/DavidHLP/UltiCode/releases/tag/v1.0.4)。在当前源码中，启用提交服务的 outbox 和 Redis Streams 适配器后，判题任务通过 Redis Streams 投递，失败时重试。
-
-↳ [v1.0.4 发行说明](https://github.com/DavidHLP/UltiCode/releases/tag/v1.0.4) &nbsp;·&nbsp; [Outbox 投递实现](https://github.com/DavidHLP/UltiCode/blob/main/services/submission/src/main/java/com/ulticode/modules/queue/outbox/dispatcher/JudgeOutboxDispatcher.java) &nbsp;·&nbsp; [架构与边界](https://github.com/DavidHLP/UltiCode/blob/main/docs/ARCHITECTURE.md)
-
-### [BossAnalyze](https://github.com/DavidHLP/BossAnalyze) &nbsp;·&nbsp; `Spring Cloud` `Spark` `Vue 3` `TypeScript`
-
-招聘数据分析平台，提供岗位、地区和薪资分布视图。[简历工作区](https://github.com/DavidHLP/BossAnalyze/blob/main/frontend/README.md)支持编辑和查看版本历史。
-
-↳ [代码仓库](https://github.com/DavidHLP/BossAnalyze) &nbsp;·&nbsp; [简历工作区说明](https://github.com/DavidHLP/BossAnalyze/blob/main/frontend/README.md)
+| 项目 | 说明 | 技术栈 |
+| :--- | :--- | :--- |
+| **[Themis](https://github.com/DavidHLP/Themis)** | 用户级编程助手规则集：约束权限确认、Git 交付流程、主机资源上限与验证证据。（[官网](https://davidhlp.github.io/Sites-Themis/)） | `Python` · `Markdown` |
+| **[Her Sunflower Smile](https://github.com/DavidHLP/her-sunflower-smile)** | 中英文个人博客与视觉随笔：基于 Astro 7 静态构建，零 React 运行时，中英文独立排版。（[线上](https://davidhlp.github.io/her-sunflower-smile/)） | `Astro` · `TypeScript` |
+| **[deepseek-offpeak](https://github.com/DavidHLP/deepseek-offpeak)** | Omarchy 小插件：本地按 UTC 时间表计算 DeepSeek 峰谷计费状态与倒计时提醒。 | `JavaScript` · `Omarchy` |
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-light.svg">
-  <img alt="" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/rule-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/rule-light.svg">
+  <img alt="" src="./assets/rule-light.svg" width="100%">
 </picture>
 
-## 02 / 技术笔记
+## 02 / 开源贡献
 
-精选自个人双语知识库的可追溯工程笔记。
+两个外部活跃仓库，共 **31 个已合并 PR** 与 **1 个进行中 PR**：
 
-| 日期 | 笔记 | 关注点 |
-| :--- | :--- | :--- |
-| <code>2026&#8209;11&#8209;27</code> | [可恢复批量抽取与大表变更](https://davidhlp.github.io/blog/legacy/note/zh-cn/recoverable-batch-extraction/) | 分片、控制批次大小、对账与切换。 |
-| <code>2026&#8209;09&#8209;08</code> | [ResiCache 如何合并并发回源请求](https://davidhlp.github.io/blog/legacy/note/zh-cn/resicache-single-flight/) | Future、分布式锁和二次查缓存如何配合。 |
-| <code>2026&#8209;09&#8209;08</code> | [UltiCode 的可恢复判题投递](https://davidhlp.github.io/blog/legacy/note/zh-cn/ulticode-outbox-redis-streams/) | 投递重试与 Stream 待确认消息的恢复。 |
+### [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp/pulls?q=is%3Apr+author%3ADavidHLP) &nbsp;·&nbsp; `9 合并` `1 进行中`
 
-[前往 **RHINE LAB** 阅读更多技术笔记 →](https://davidhlp.github.io/)
+本地代码图谱与 MCP 服务。
+
+- [`#3418`](https://github.com/DeusData/codebase-memory-mcp/pull/3418) *（进行中）* — 修复 TypeScript / TSX 泛型标签模板语法解析
+- [`#3417`](https://github.com/DeusData/codebase-memory-mcp/pull/3417) — 修复 TSX Hook 调用与 JSX 导入的词法绑定识别
+- [`#3339`](https://github.com/DeusData/codebase-memory-mcp/pull/3339) — 修复 Ubuntu 诊断与 Intel macOS CI 测试阻塞
+- [`#3333`](https://github.com/DeusData/codebase-memory-mcp/pull/3333) — 修复 Java 嵌套接口按声明类型解析
+- [`#3332`](https://github.com/DeusData/codebase-memory-mcp/pull/3332) — 支持 Java 记录模式中的 `final` 绑定语法
+- [`#1229`](https://github.com/DeusData/codebase-memory-mcp/pull/1229) — 接入 Oh My Pi (omp) 作为第 44 个客户端
+
+### [ch6vip/novel-sound](https://github.com/ch6vip/novel-sound/pulls?q=is%3Apr+author%3ADavidHLP) &nbsp;·&nbsp; `22 合并`
+
+搭建并打磨实验性 Linux 桌面端（`Flutter` / `Rust`）：
+
+- [`#533`](https://github.com/ch6vip/novel-sound/pull/533) — 修复仅提示词/待处理书籍在导出列表中的展示
+- [`#530`](https://github.com/ch6vip/novel-sound/pull/530) / [`#468`](https://github.com/ch6vip/novel-sound/pull/468) — 桌面端退出流程加固，避免关闭窗口后进程残留
+- [`#462`](https://github.com/ch6vip/novel-sound/pull/462) / [`#329`](https://github.com/ch6vip/novel-sound/pull/329) — 系统朗读与 MPRIS 曲目标识集成
+- [`#332`](https://github.com/ch6vip/novel-sound/pull/332) — 实验性 Arch Linux 安装包与构建 CI
+- [`#338`](https://github.com/ch6vip/novel-sound/pull/338) / [`#373`](https://github.com/ch6vip/novel-sound/pull/373) — 密钥库 GObject 符号绑定与代理状态探测修复
+
+<br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-light.svg">
-  <img alt="" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/rule-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/rule-light.svg">
+  <img alt="" src="./assets/rule-light.svg" width="100%">
 </picture>
+
+## 03 / 文章
+
+| 日期 | 文章 |
+| :--- | :--- |
+| `2026-12-21` | [向日葵、美少女与晚霞](https://davidhlp.github.io/her-sunflower-smile/golden-angle/) — *停在十七点四十二分的一幅画：光先落在花瓣上，夜色藏进裙褶里，笑意停在她指尖后面。* |
+| `2026-12-17` | [清理 Codex 技能目录的两天](https://davidhlp.github.io/her-sunflower-smile/sunflower/) — *我拿两个真实的 bug 测了三套 AI 技能配置，得分打成平手。后来把 README 里两个 RTK 链接的目标地址对调，九份补丁竟然全放行了。* |
+
+<p align="right">
+  <sub>配色取自 <em>Velvet Dusk</em> 与 <a href="https://davidhlp.github.io/her-sunflower-smile/">Her Sunflower Smile</a>。</sub>
+</p>

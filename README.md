@@ -1,61 +1,78 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/hero-light.svg">
-  <img alt="DavidHLP — Engineering Archive" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="DavidHLP — Her Sunflower Smile" src="./assets/hero-light.svg" width="100%">
 </picture>
 
-[**RHINE LAB Archive**](https://davidhlp.github.io/) &nbsp;·&nbsp; [Projects](#01--selected-projects) &nbsp;·&nbsp; [Notes](#02--engineering-notes) &nbsp;·&nbsp; [**简体中文**](README.zh-CN.md)
+<p align="center">
+  <a href="https://davidhlp.github.io/her-sunflower-smile/"><strong>Her Sunflower Smile</strong></a> &nbsp;·&nbsp;
+  <a href="https://davidhlp.github.io/Sites-Themis/">Themis</a> &nbsp;·&nbsp;
+  <a href="#02--open-source">Open Source</a> &nbsp;·&nbsp;
+  <a href="#03--writing">Writing</a> &nbsp;·&nbsp;
+  <a href="README.zh-CN.md"><strong>简体中文</strong></a>
+</p>
 
-> I’m a Java backend developer building **ResiCache** and **UltiCode**. I write about how caches behave under load, how systems recover from failures, and how to verify large data changes.
+> Boilerplate isn’t the bottleneck anymore—scope, verification, and taste are.  
+> I build guardrails for coding agents, send fixes upstream, and write quiet notes about light and code.
 
-## 01 / Selected Projects
+<br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/systems-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/systems-light.svg">
-  <img alt="System Topology Index: ResiCache, UltiCode, BossAnalyze" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/systems-light.svg" width="100%">
-</picture>
+## 01 / Building
 
-### [ResiCache](https://github.com/DavidHLP/ResiCache) &nbsp;·&nbsp; `Spring Cache` `Redis` `Java 21` `Spring Boot 4`
-
-Redis cache protection for Spring Cache. With `sync=true`, concurrent misses for the same key can share one load result within a JVM (with a distributed lock backend or an explicit local-only setting). The current source targets Java 21 and Spring Boot 4; check compatibility before choosing a published release.
-
-↳ [Single-flight implementation](https://github.com/DavidHLP/ResiCache/blob/main/src/main/java/io/github/davidhlp/spring/cache/redis/cache/SyncSupport.java) &nbsp;·&nbsp; [Compatibility & boundaries](https://github.com/DavidHLP/ResiCache/blob/main/COMPATIBILITY.md)
-
-### [UltiCode](https://github.com/DavidHLP/UltiCode) &nbsp;·&nbsp; `v1.0.4` `Java 17` `Redis Streams` `Docker` `Vue 3`
-
-A self-hosted online judge for coding practice and contests, executing submissions in isolated Docker sandboxes. The latest public release is [v1.0.4](https://github.com/DavidHLP/UltiCode/releases/tag/v1.0.4). In the current source, with the submission outbox and its Streams adapter enabled, the dispatcher queues judge jobs in Redis Streams and retries failed dispatches.
-
-↳ [v1.0.4 Release](https://github.com/DavidHLP/UltiCode/releases/tag/v1.0.4) &nbsp;·&nbsp; [Outbox dispatcher](https://github.com/DavidHLP/UltiCode/blob/main/services/submission/src/main/java/com/ulticode/modules/queue/outbox/dispatcher/JudgeOutboxDispatcher.java) &nbsp;·&nbsp; [Architecture](https://github.com/DavidHLP/UltiCode/blob/main/docs/ARCHITECTURE.md)
-
-### [BossAnalyze](https://github.com/DavidHLP/BossAnalyze) &nbsp;·&nbsp; `Spring Cloud` `Spark` `Vue 3` `TypeScript`
-
-Recruitment analytics with views for job roles, locations, and salary distributions. The [résumé workspace](https://github.com/DavidHLP/BossAnalyze/blob/main/frontend/README.md) supports editing and version history.
-
-↳ [Repository](https://github.com/DavidHLP/BossAnalyze) &nbsp;·&nbsp; [Résumé workspace](https://github.com/DavidHLP/BossAnalyze/blob/main/frontend/README.md)
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| **[Themis](https://github.com/DavidHLP/Themis)** | User-level instruction set for coding agents: authorization checks, clean Git delivery, host resource limits, and proof that a fix works. ([Site](https://davidhlp.github.io/Sites-Themis/)) | `Python` · `Markdown` |
+| **[Her Sunflower Smile](https://github.com/DavidHLP/her-sunflower-smile)** | Bilingual personal blog and visual essays—static Astro 7, zero React runtime, separate CJK and English typography. ([Live](https://davidhlp.github.io/her-sunflower-smile/)) | `Astro` · `TypeScript` |
+| **[deepseek-offpeak](https://github.com/DavidHLP/deepseek-offpeak)** | Tiny Omarchy plugin computing DeepSeek peak/off-peak billing states and countdowns locally from the UTC timetable. | `JavaScript` · `Omarchy` |
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-light.svg">
-  <img alt="" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/rule-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/rule-light.svg">
+  <img alt="" src="./assets/rule-light.svg" width="100%">
 </picture>
 
-## 02 / Engineering Notes
+## 02 / Open source
 
-Selected traceable engineering notes from the bilingual knowledge base.
+**31 merged PRs** and **1 open PR** across two active upstream repositories:
 
-| Date | Note | Focus |
-| :--- | :--- | :--- |
-| <code>2026&#8209;11&#8209;27</code> | [Recoverable bulk extraction and large-table changes](https://davidhlp.github.io/blog/legacy/note/en/recoverable-batch-extraction/) | Partitioning, bounded batches, reconciliation, and database cutover. |
-| <code>2026&#8209;09&#8209;08</code> | [Single-flight loading in ResiCache](https://davidhlp.github.io/blog/legacy/note/en/resicache-single-flight/) | How futures, a distributed lock, and a second cache check work together. |
-| <code>2026&#8209;09&#8209;08</code> | [Recoverable judge delivery in UltiCode](https://davidhlp.github.io/blog/legacy/note/en/ulticode-outbox-redis-streams/) | Retries and recovery of pending stream entries. |
+### [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp/pulls?q=is%3Apr+author%3ADavidHLP) &nbsp;·&nbsp; `9 merged` `1 open`
 
-[More engineering notes on **RHINE LAB** →](https://davidhlp.github.io/)
+Local code-intelligence graph and MCP server.
+
+- [`#3418`](https://github.com/DeusData/codebase-memory-mcp/pull/3418) *(open)* — `fix(grammar): accept generic tagged templates in TypeScript and TSX`
+- [`#3417`](https://github.com/DeusData/codebase-memory-mcp/pull/3417) — `fix(tsx): respect lexical bindings for hook calls and JSX imports`
+- [`#3339`](https://github.com/DeusData/codebase-memory-mcp/pull/3339) — `ci(test): unblock Ubuntu diagnostics and Intel macOS tests`
+- [`#3333`](https://github.com/DeusData/codebase-memory-mcp/pull/3333) — `fix(java): resolve imported nested interfaces by their declaring type`
+- [`#3332`](https://github.com/DeusData/codebase-memory-mcp/pull/3332) — `fix(grammar): accept final bindings in Java record patterns`
+- [`#1229`](https://github.com/DeusData/codebase-memory-mcp/pull/1229) — `feat(cli): add Oh My Pi (omp) as 44th client surface`
+
+### [ch6vip/novel-sound](https://github.com/ch6vip/novel-sound/pulls?q=is%3Apr+author%3ADavidHLP) &nbsp;·&nbsp; `22 merged`
+
+Built and hardened the experimental Linux desktop port (`Flutter` / `Rust`):
+
+- [`#533`](https://github.com/ch6vip/novel-sound/pull/533) — `fix(ai): list prompt-only and pending-only books for per-book export`
+- [`#530`](https://github.com/ch6vip/novel-sound/pull/530) / [`#468`](https://github.com/ch6vip/novel-sound/pull/468) — clean application exit and desktop shutdown hardening
+- [`#462`](https://github.com/ch6vip/novel-sound/pull/462) / [`#329`](https://github.com/ch6vip/novel-sound/pull/329) — system TTS and MPRIS track identity integration
+- [`#332`](https://github.com/ch6vip/novel-sound/pull/332) — experimental Arch packaging and build CI
+- [`#338`](https://github.com/ch6vip/novel-sound/pull/338) / [`#373`](https://github.com/ch6vip/novel-sound/pull/373) — keyring GObject bindings and Linux proxy probes
+
+<br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-light.svg">
-  <img alt="" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@eca7d4423782a9388019923f56d9e28a0e000632/assets/rule-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/rule-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/rule-light.svg">
+  <img alt="" src="./assets/rule-light.svg" width="100%">
 </picture>
+
+## 03 / Writing
+
+| Date | Essay |
+| :--- | :--- |
+| `2026-12-21` | [The girl with a sunflower at sunset](https://davidhlp.github.io/her-sunflower-smile/golden-angle/) — *5:42 PM in a single frame: dusk settles on the petals first, blue hour slips into her dress, and half a smile lingers behind her fingertips.* |
+| `2026-12-17` | [Two days cleaning up my Codex skills](https://davidhlp.github.io/her-sunflower-smile/sunflower/) — *I tested three AI skill setups on two real bugs and got an exact tie. Later I swapped two RTK links in a README, and all nine patches waved it right through.* |
+
+<p align="right">
+  <sub>Palette borrowed from <em>Velvet Dusk</em> &amp; <a href="https://davidhlp.github.io/her-sunflower-smile/">Her Sunflower Smile</a>.</sub>
+</p>
