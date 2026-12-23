@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@d5fe501a2f12f5d74847dd24b754c4e7adbb93c9/assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@d5fe501a2f12f5d74847dd24b754c4e7adbb93c9/assets/hero-light.svg">
-  <img alt="DavidHLP — Her Sunflower Smile" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@d5fe501a2f12f5d74847dd24b754c4e7adbb93c9/assets/hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3c489ff3696587daf1ecd06c487f0db2fce14f2c/assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3c489ff3696587daf1ecd06c487f0db2fce14f2c/assets/hero-light.svg">
+  <img alt="DavidHLP — Her Sunflower Smile" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3c489ff3696587daf1ecd06c487f0db2fce14f2c/assets/hero-light.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -20,8 +20,8 @@
 
 ### 开源贡献
 
-- **[DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp/pulls?q=is%3Apr+author%3ADavidHLP)** — `9 合并` `1 进行中` · TSX、Java、Swift、CI、omp
-- **[ch6vip/novel-sound](https://github.com/ch6vip/novel-sound/pulls?q=is%3Apr+author%3ADavidHLP)** — `22 合并` · Linux 桌面端、Arch 打包、TTS / MPRIS
+- **[DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp/pulls?q=is%3Apr+author%3ADavidHLP)** — TSX、Java、Swift、CI、omp
+- **[ch6vip/novel-sound](https://github.com/ch6vip/novel-sound/pulls?q=is%3Apr+author%3ADavidHLP)** — Linux 桌面端、Arch 打包、TTS / MPRIS
 
 ### 文章
 
