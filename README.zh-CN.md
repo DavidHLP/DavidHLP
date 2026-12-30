@@ -1,4 +1,4 @@
-<!-- Her Sunflower Smile · self-contained animated and interactive SVG card -->
-<a href="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@d8da05e5389d1bf56ea142a082fc8386411df8c7/assets/tilemoor-profile-zh.svg">
-  <img src="https://raw.githubusercontent.com/DavidHLP/DavidHLP/d8da05e5389d1bf56ea142a082fc8386411df8c7/assets/tilemoor-profile-zh.svg" width="100%" alt="你好，我是 David。捧葵含笑。Java 后端、AI 编程与开源。向日葵和落花十字绣。点击打开互动名片，使用博客、RSS、项目及语言链接。">
+<!-- Her Sunflower Smile · full animated SVG with coordinate-based links -->
+<a href="https://profile-links.davidhlp.dpdns.org/zh">
+  <img ismap src="https://raw.githubusercontent.com/DavidHLP/DavidHLP/a82c6637d4c28103152ec0cc2f13a3e7d90c6357/assets/tilemoor-links-zh.svg" width="846" alt="你好，我是 David。捧葵含笑。动态个人名片，包含博客、RSS、语言和项目链接。键盘或点击按钮之外可打开完整名片。">
 </a>
