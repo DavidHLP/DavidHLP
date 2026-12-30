@@ -1,69 +1,52 @@
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DavidHLP/DavidHLP/main/assets/tilemoor-folio-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DavidHLP/DavidHLP/main/assets/tilemoor-folio-light.svg">
+  <img alt="Hi, I’m David. Her Sunflower Smile." src="https://raw.githubusercontent.com/DavidHLP/DavidHLP/main/assets/tilemoor-folio-light.svg" width="100%">
+</picture>
+
+<p align="center">
+  Java 后端 · 开发工具 · AI 编程 · 计算机图形<br>
+  <a href="https://davidhlp.github.io/her-sunflower-smile/"><strong>捧葵含笑 · 阅读博客</strong> ↗</a> &nbsp;·&nbsp; <a href="https://davidhlp.github.io/her-sunflower-smile/feed.xml">RSS</a> &nbsp;·&nbsp; <a href="README.md">English</a>
+</p>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/plate-dark.jpg">
   <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/plate-light.jpg">
-  <img alt="夕阳下，戴草帽的少女手捧两朵向日葵，指尖轻掩在唇边。" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/plate-light.jpg" width="100%">
+  <img alt="夕阳下，戴草帽的少女手捧向日葵，笑意藏在指尖。" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/plate-light.jpg" width="100%">
 </picture>
 
 <p align="center">
-  <sub>暮色落在花瓣上，笑意藏在指尖。 &nbsp;·&nbsp; 插画 <a href="https://www.pixiv.net/users/2345928">EB十</a> &nbsp;·&nbsp; <a href="README.md">English</a></sub>
+  <sub><em>暮色落在花瓣上，笑意藏在指尖。</em> &nbsp;·&nbsp; 插画 <a href="https://www.pixiv.net/users/2345928">EB十</a></sub>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/rule-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/rule-light.svg">
-  <img alt="" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/rule-light.svg" width="100%">
-</picture>
+## 01 · 项目
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/wordmark-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/wordmark-light.svg">
-    <img alt="DavidHLP" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/wordmark-light.svg" width="100%">
-  </picture>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/DavidHLP/Themis">Themis</a></strong><br><sub>PYTHON · CODING AGENTS</sub><br>编程 Agent 的授权边界、验证证据及 Git 交付规则。</td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/DavidHLP/deepseek-offpeak">deepseek-offpeak</a></strong><br><sub>JAVASCRIPT · LINUX</sub><br>本地计算 DeepSeek 峰谷时段的 Omarchy 桌面插件。</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/DavidHLP/ResiCache">ResiCache</a></strong><br><sub>JAVA · REDIS</sub><br>Spring Cache 与 Redis 的缓存保护及热点刷新。</td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/DavidHLP/UltiCode">UltiCode</a></strong><br><sub>JAVA · FULL STACK</sub><br>开源在线判题平台，支持题库、竞赛和沙箱判题。</td>
+  </tr>
+</table>
 
-<p align="center">
-  写软件，做开发工具、编程助手规则和一些视觉小练习。<br>
-  日常笔记放在 <a href="https://davidhlp.github.io/her-sunflower-smile/"><strong>Her Sunflower Smile</strong></a>（<a href="https://github.com/DavidHLP/her-sunflower-smile">源码</a>）。
-</p>
+<p><sub><strong>日常技术栈</strong> &nbsp;·&nbsp; Java / Rust / TypeScript / Python / Astro / Vue / Linux &amp; Wayland</sub></p>
 
-<br>
+## 02 · 开源足迹
 
-### 文章
+- **[codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp/pulls?q=is%3Apr+author%3ADavidHLP)** — TypeScript/TSX 绑定、Java 接口解析、Swift 声明识别与跨平台 CI。
+- **[novel-sound](https://github.com/ch6vip/novel-sound/pulls?q=is%3Apr+author%3ADavidHLP)** — Linux 桌面移植、Arch 打包、TTS 与 MPRIS。
+- **[b-end-design-system-skill](https://github.com/Ludi-Herry/b-end-design-system-skill/pulls?q=is%3Apr+author%3ADavidHLP)** — 设计系统 Skill 的开源贡献。
 
-- `2026-12-21` &nbsp;&mdash;&nbsp; [向日葵、美少女与晚霞](https://davidhlp.github.io/her-sunflower-smile/golden-angle/)
-- `2026-12-17` &nbsp;&mdash;&nbsp; [清理 Codex 技能目录的两天](https://davidhlp.github.io/her-sunflower-smile/sunflower/)
+## 03 · 最近文章
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/hairline-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/hairline-light.svg">
-  <img alt="" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/hairline-light.svg" width="100%">
-</picture>
+- `2026-12-21` · [向日葵、美少女与晚霞](https://davidhlp.github.io/her-sunflower-smile/golden-angle/)
+- `2026-12-17` · [清理 Codex 技能目录的两天](https://davidhlp.github.io/her-sunflower-smile/sunflower/)
 
-### 项目
+---
 
-- **[Themis](https://github.com/DavidHLP/Themis)** &nbsp;&mdash;&nbsp; 编程助手的用户级规则与验收边界。&nbsp;<sub>（<a href="https://davidhlp.github.io/Sites-Themis/">站点</a>）</sub>
-- **[deepseek-offpeak](https://github.com/DavidHLP/deepseek-offpeak)** &nbsp;&mdash;&nbsp; 按 UTC 时段在本地计算 DeepSeek 峰谷计费的 Omarchy 插件。
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/hairline-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/hairline-light.svg">
-  <img alt="" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/hairline-light.svg" width="100%">
-</picture>
-
-### 开源
-
-- **[DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp/pulls?q=is%3Apr+author%3ADavidHLP)** &nbsp;&mdash;&nbsp; TSX、Java、Swift、CI 与 Oh My Pi（`omp`）。
-- **[ch6vip/novel-sound](https://github.com/ch6vip/novel-sound/pulls?q=is%3Apr+author%3ADavidHLP)** &nbsp;&mdash;&nbsp; Linux 桌面端移植、Arch 打包及 TTS / MPRIS。
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/phyllotaxis-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/phyllotaxis-light.svg">
-  <img alt="由珊瑚、花瓣黄、蜜色与石板蓝构成的黄金角向日葵花盘。" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/phyllotaxis-light.svg" width="100%">
-</picture>
-
-<p align="center">
-  <sub>17:42 → 18:19 &nbsp;·&nbsp; <a href="https://davidhlp.github.io/her-sunflower-smile/">Her Sunflower Smile</a></sub>
+<p align="center"><em>代码留在 GitHub，文字留给 RSS。</em><br>
+  <sub><a href="https://davidhlp.github.io/her-sunflower-smile/">Her Sunflower Smile</a> &nbsp;·&nbsp; <a href="https://davidhlp.github.io/her-sunflower-smile/feed.xml">RSS</a> &nbsp;·&nbsp; <a href="https://github.com/DavidHLP/her-sunflower-smile">博客源码</a></sub>
 </p>

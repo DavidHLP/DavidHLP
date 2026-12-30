@@ -1,69 +1,52 @@
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DavidHLP/DavidHLP/main/assets/tilemoor-folio-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DavidHLP/DavidHLP/main/assets/tilemoor-folio-light.svg">
+  <img alt="Hi, I’m David. Her Sunflower Smile." src="https://raw.githubusercontent.com/DavidHLP/DavidHLP/main/assets/tilemoor-folio-light.svg" width="100%">
+</picture>
+
+<p align="center">
+  Java backend · Developer tools · Coding agents · Computer graphics<br>
+  <a href="https://davidhlp.github.io/her-sunflower-smile/"><strong>Read Her Sunflower Smile</strong> ↗</a> &nbsp;·&nbsp; <a href="https://davidhlp.github.io/her-sunflower-smile/feed.xml">RSS</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">中文</a>
+</p>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/plate-dark.jpg">
   <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/plate-light.jpg">
-  <img alt="At sunset, a girl in a straw hat holds two sunflowers in a late-summer field, fingertips resting lightly near her smile." src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/plate-light.jpg" width="100%">
+  <img alt="At sunset, a girl in a straw hat holds sunflowers in a late-summer field." src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/plate-light.jpg" width="100%">
 </picture>
 
 <p align="center">
-  <sub><em>Dusk settles on the petals. A smile hides behind her fingertips.</em> &nbsp;·&nbsp; Art by <a href="https://www.pixiv.net/users/2345928">EB十</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">中文</a></sub>
+  <sub><em>Dusk settles on the petals. A smile hides behind her fingertips.</em> &nbsp;·&nbsp; Art by <a href="https://www.pixiv.net/users/2345928">EB十</a></sub>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/rule-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/rule-light.svg">
-  <img alt="" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/rule-light.svg" width="100%">
-</picture>
+## 01 · Selected work
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/wordmark-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/wordmark-light.svg">
-    <img alt="DavidHLP" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/wordmark-light.svg" width="100%">
-  </picture>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/DavidHLP/Themis">Themis</a></strong><br><sub>PYTHON · CODING AGENTS</sub><br>Agent guardrails for scope, verification evidence, and Git delivery.</td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/DavidHLP/deepseek-offpeak">deepseek-offpeak</a></strong><br><sub>JAVASCRIPT · LINUX</sub><br>Omarchy desktop plugin for DeepSeek peak/off-peak billing.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/DavidHLP/ResiCache">ResiCache</a></strong><br><sub>JAVA · REDIS</sub><br>Spring Cache and Redis protection with hot-key refresh.</td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/DavidHLP/UltiCode">UltiCode</a></strong><br><sub>JAVA · FULL STACK</sub><br>Open-source online judge with problem sets, contests, and sandboxed judgments.</td>
+  </tr>
+</table>
 
-<p align="center">
-  Software engineer building developer tools, agent rules, and small visual studies.<br>
-  Notes live at <a href="https://davidhlp.github.io/her-sunflower-smile/"><strong>Her Sunflower Smile</strong></a> (<a href="https://github.com/DavidHLP/her-sunflower-smile">source</a>).
-</p>
+<p><sub><strong>Everyday stack</strong> &nbsp;·&nbsp; Java / Rust / TypeScript / Python / Astro / Vue / Linux &amp; Wayland</sub></p>
 
-<br>
+## 02 · Open-source trail
 
-### Writing
+- **[codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp/pulls?q=is%3Apr+author%3ADavidHLP)** — TypeScript/TSX bindings, Java interface parsing, Swift declarations, and cross-platform CI.
+- **[novel-sound](https://github.com/ch6vip/novel-sound/pulls?q=is%3Apr+author%3ADavidHLP)** — Linux desktop port, Arch packaging, TTS, and MPRIS.
+- **[b-end-design-system-skill](https://github.com/Ludi-Herry/b-end-design-system-skill/pulls?q=is%3Apr+author%3ADavidHLP)** — Contributions to an agent skill for design systems.
 
-- `2026-12-21` &nbsp;&mdash;&nbsp; [The girl with a sunflower at sunset](https://davidhlp.github.io/her-sunflower-smile/golden-angle/)
-- `2026-12-17` &nbsp;&mdash;&nbsp; [Two days cleaning up my Codex skills](https://davidhlp.github.io/her-sunflower-smile/sunflower/)
+## 03 · Recent writing
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/hairline-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/hairline-light.svg">
-  <img alt="" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/hairline-light.svg" width="100%">
-</picture>
+- `2026-12-21` · [The girl with a sunflower at sunset](https://davidhlp.github.io/her-sunflower-smile/golden-angle/)
+- `2026-12-17` · [Two days cleaning up my Codex skills](https://davidhlp.github.io/her-sunflower-smile/sunflower/)
 
-### Projects
+---
 
-- **[Themis](https://github.com/DavidHLP/Themis)** &nbsp;&mdash;&nbsp; User-level rules and verification boundaries for coding agents. &nbsp;<sub>(<a href="https://davidhlp.github.io/Sites-Themis/">site</a>)</sub>
-- **[deepseek-offpeak](https://github.com/DavidHLP/deepseek-offpeak)** &nbsp;&mdash;&nbsp; Omarchy plugin tracking DeepSeek peak/off-peak billing locally from UTC.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/hairline-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/hairline-light.svg">
-  <img alt="" src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/hairline-light.svg" width="100%">
-</picture>
-
-### Open Source
-
-- **[DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp/pulls?q=is%3Apr+author%3ADavidHLP)** &nbsp;&mdash;&nbsp; TSX, Java, Swift, CI, and Oh My Pi (`omp`).
-- **[ch6vip/novel-sound](https://github.com/ch6vip/novel-sound/pulls?q=is%3Apr+author%3ADavidHLP)** &nbsp;&mdash;&nbsp; Linux desktop port, Arch packaging, TTS, and MPRIS.
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/phyllotaxis-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/phyllotaxis-light.svg">
-  <img alt="Golden-angle phyllotaxis rosette in coral, petal yellow, honey gold, and slate blue." src="https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@3a7a4fde8ac8f69a339ab933102ddb8cc74f62ba/assets/phyllotaxis-light.svg" width="100%">
-</picture>
-
-<p align="center">
-  <sub>17:42 → 18:19 &nbsp;·&nbsp; <a href="https://davidhlp.github.io/her-sunflower-smile/">Her Sunflower Smile</a></sub>
+<p align="center"><em>Code on GitHub, writing via RSS.</em><br>
+  <sub><a href="https://davidhlp.github.io/her-sunflower-smile/">Her Sunflower Smile</a> &nbsp;·&nbsp; <a href="https://davidhlp.github.io/her-sunflower-smile/feed.xml">RSS</a> &nbsp;·&nbsp; <a href="https://github.com/DavidHLP/her-sunflower-smile">Source</a></sub>
 </p>
