@@ -72,6 +72,65 @@ const DEST = {
   }
 };
 const CARD = {"en":"https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@a82c6637d4c28103152ec0cc2f13a3e7d90c6357/assets/tilemoor-links-en.svg","zh":"https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@a82c6637d4c28103152ec0cc2f13a3e7d90c6357/assets/tilemoor-links-zh.svg"};
+const ALIGNED_BOXES = [
+  {
+    "key": "blog",
+    "x1": 41,
+    "y1": 716,
+    "x2": 121,
+    "y2": 744
+  },
+  {
+    "key": "rss",
+    "x1": 155,
+    "y1": 716,
+    "x2": 235,
+    "y2": 744
+  },
+  {
+    "key": "lang",
+    "x1": 269,
+    "y1": 716,
+    "x2": 349,
+    "y2": 744
+  },
+  {
+    "key": "artist",
+    "x1": 383,
+    "y1": 716,
+    "x2": 463,
+    "y2": 744
+  },
+  {
+    "key": "themis",
+    "x1": 497,
+    "y1": 716,
+    "x2": 577,
+    "y2": 744
+  },
+  {
+    "key": "resicache",
+    "x1": 611,
+    "y1": 716,
+    "x2": 691,
+    "y2": 744
+  },
+  {
+    "key": "ulticode",
+    "x1": 725,
+    "y1": 716,
+    "x2": 805,
+    "y2": 744
+  },
+  {
+    "key": "projects",
+    "x1": 839,
+    "y1": 716,
+    "x2": 919,
+    "y2": 744
+  }
+];
+const ALIGNED_CARD = {"en":"https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@d3fbf65a387770c7852cff36a0bd8523935c6834/assets/tilemoor-aligned-en.svg","zh":"https://cdn.jsdelivr.net/gh/DavidHLP/DavidHLP@d3fbf65a387770c7852cff36a0bd8523935c6834/assets/tilemoor-aligned-zh.svg"};
 function selectTarget(x,y,lo,hi,boxes){
  const EPS=1; if(!Number.isInteger(x)||!Number.isInteger(y)||x<0||y<0||lo>hi)return null;
  let found=[];
@@ -88,7 +147,7 @@ function widthRange(viewport){
  if(viewport<768)return [Math.max(180,viewport-110),Math.min(846,viewport-12)];
  return [Math.max(180,viewport*.55-40),Math.min(846,viewport*.84)];
 }
-export {BOXES,selectTarget,widthRange};
+export {BOXES,ALIGNED_BOXES,selectTarget,widthRange};
 const headers = {'Cache-Control':'no-store','Referrer-Policy':'no-referrer','X-Content-Type-Options':'nosniff','X-Robots-Tag':'noindex'};
 function destination(key,lang){return key==='lang'?DEST.lang[lang]:DEST[key]||CARD[lang];}
 function redirect(to){return new Response(null,{status:302,headers:{...headers,Location:to}});}
@@ -96,6 +155,18 @@ export default {async fetch(request){
  const u=new URL(request.url), route=u.pathname.replace(/\/$/,'')||'/';
  if(request.method!=='GET'&&request.method!=='HEAD')return new Response('Method not allowed',{status:405,headers:{...headers,Allow:'GET, HEAD'}});
  if(route==='/healthz')return new Response('ok',{headers:{...headers,'Content-Type':'text/plain; charset=utf-8'}});
+ // Versioned layout: all buttons share a horizontal baseline.
+ // A scale-independent ray resolves clicks without guessing the viewport.
+ // If several button rectangles are feasible, open the full card rather than guessing.
+ const alignedLang=route==='/v2/en'?'en':route==='/v2/zh'?'zh':null;
+ if(alignedLang){
+   const m=/^\?(\d{1,4}),(\d{1,4})$/.exec(u.search);
+   if(!m)return redirect(ALIGNED_CARD[alignedLang]);
+   const x=Number(m[1]),y=Number(m[2]);
+   if(x>846||y>817||y<1)return redirect(ALIGNED_CARD[alignedLang]);
+   const hit=selectTarget(x,y,180,846,ALIGNED_BOXES);
+   return redirect(hit?destination(hit,alignedLang):ALIGNED_CARD[alignedLang]);
+ }
  const lang=route==='/zh'?'zh':route==='/en'?'en':null;
  if(!lang)return new Response('Not found',{status:404,headers});
  const m=/^\?(\d{1,4}),(\d{1,4})$/.exec(u.search);
