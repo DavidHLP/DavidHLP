@@ -20,9 +20,10 @@
 <p align="center"><sub><em>Dusk settles on the petals. A smile hides behind her fingertips.</em> &nbsp;·&nbsp; Art by <a href="https://www.pixiv.net/users/2345928">EB十</a></sub></p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DavidHLP/DavidHLP/main/assets/tilemoor-meadow-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DavidHLP/DavidHLP/main/assets/tilemoor-meadow-light.svg">
-  <img src="https://raw.githubusercontent.com/DavidHLP/DavidHLP/main/assets/tilemoor-meadow-light.svg" width="100%" alt="">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DavidHLP/DavidHLP/main/assets/tilemoor-meadow-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/DavidHLP/DavidHLP/main/assets/tilemoor-meadow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DavidHLP/DavidHLP/main/assets/tilemoor-falling-dark.svg">
+  <img src="https://raw.githubusercontent.com/DavidHLP/DavidHLP/main/assets/tilemoor-falling-light.svg" width="100%" alt="">
 </picture>
 
 <p align="center"><sub>JAVA · RUST · TYPESCRIPT · PYTHON · LINUX</sub></p>
